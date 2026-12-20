@@ -12,7 +12,7 @@ hero:
       link: /policy
     - theme: alt
       text: 使用指南
-      link: /guide
+      link: /guide/
 
 features:
   - title: 🔐 多种登录方式
